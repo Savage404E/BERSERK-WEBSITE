@@ -1,5 +1,5 @@
-# SAVAGE Discord Bot Website
-A modern, gaming-themed website for the SAVAGE Discord Bot built with React and Vite.
+# BERSERK Discord Bot Website
+A modern, gaming-themed website for the BERSERK Discord Bot built with React and Vite.
 
 live website : https://savage404e.github.io/SAVAGE-WEBSITE/
 
@@ -38,8 +38,9 @@ website of savage/
 
 ## License
 
-© 2024 SAVAGE Discord Bot. All rights reserved.
+© 2024 BERSERK Discord Bot. All rights reserved.
 
 ```
 
 BeSavage
+
