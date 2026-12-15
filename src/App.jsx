@@ -1,15 +1,15 @@
 import { useState, useEffect } from 'react';
 
 const assetUrl = (fileName) => `${import.meta.env.BASE_URL}${fileName}`;
-const MIN_ECONOMY_TOTAL = 85_000_000;
-const MAX_ECONOMY_TOTAL = 150_000_000;
+const MIN_ECONOMY_TOTAL = 200_000_000;
+const MAX_ECONOMY_TOTAL = 250_000_000;
 const MIN_ACTIVE_USERS = 1_780;
 const MAX_ACTIVE_USERS = 1_830;
 
 function App() {
   const [isMobile, setIsMobile] = useState(false);
   const [isSmallMobile, setIsSmallMobile] = useState(false);
-  const [economyTotal, setEconomyTotal] = useState(93_651_162);
+  const [economyTotal, setEconomyTotal] = useState(225_000_000);
   const [activeUsers, setActiveUsers] = useState(1_813);
 
   useEffect(() => {
@@ -65,6 +65,8 @@ function App() {
   const styles = {
     container: {
       minHeight: '100vh',
+      width: '100%',
+      overflowX: 'hidden',
       backgroundColor: '#0a0a0f',
       color: 'white',
     },
@@ -89,7 +91,8 @@ function App() {
     logo: {
       display: 'flex',
       alignItems: 'center',
-      gap: '12px',
+      gap: isMobile ? '8px' : '12px',
+      minWidth: 0,
     },
     logoText: {
       fontSize: isMobile ? '16px' : '24px',
@@ -113,9 +116,7 @@ function App() {
       fontSize: isMobile ? '12px' : 'inherit',
     },
     hero: {
-      paddingTop: isMobile ? '80px' : '128px',
-      paddingBottom: isMobile ? '32px' : '80px',
-      padding: isMobile ? '12px' : '24px',
+      padding: isMobile ? '88px 12px 32px' : '128px 24px 80px',
       textAlign: 'center',
       position: 'relative',
       backgroundImage: `url(${assetUrl('hero-bg.gif')})`,
@@ -155,7 +156,7 @@ function App() {
       marginBottom: '32px',
     },
     title: {
-      fontSize: 'clamp(56px, 8vw, 80px)',
+      fontSize: isMobile ? 'clamp(40px, 13vw, 56px)' : 'clamp(56px, 8vw, 80px)',
       fontWeight: 'bold',
       marginBottom: '24px',
       textShadow: '0 0 40px rgba(107, 33, 168, 0.3)',
@@ -169,7 +170,7 @@ function App() {
       animation: 'gradient 3s ease infinite',
     },
     description: {
-      fontSize: '22px',
+      fontSize: isMobile ? '16px' : '22px',
       color: '#9ca3af',
       maxWidth: '672px',
       margin: '0 auto 40px',
@@ -177,9 +178,10 @@ function App() {
     },
     ctaContainer: {
       display: 'flex',
-      flexDirection: 'row',
+      flexDirection: isMobile ? 'column' : 'row',
       gap: '16px',
       justifyContent: 'center',
+      alignItems: 'stretch',
       marginBottom: '64px',
       flexWrap: 'wrap',
     },
@@ -188,6 +190,7 @@ function App() {
       alignItems: 'center',
       justifyContent: 'center',
       gap: '8px',
+      width: isMobile ? '100%' : 'auto',
     },
     secondaryButton: {
       border: '1px solid rgba(107, 33, 168, 0.5)',
@@ -217,7 +220,7 @@ function App() {
       textAlign: 'center',
     },
     statNumber: {
-      fontSize: isSmallMobile ? '18px' : isMobile ? '24px' : '36px',
+      fontSize: isSmallMobile ? '18px' : isMobile ? 'clamp(18px, 5vw, 24px)' : '36px',
       fontWeight: 'bold',
       background: 'linear-gradient(to right, #a855f7, #c084fc)',
       WebkitBackgroundClip: 'text',
@@ -299,6 +302,8 @@ function App() {
     },
     gamePictureImage: {
       flex: '1',
+      minWidth: 0,
+      width: '100%',
       borderRadius: '16px',
       overflow: 'hidden',
       boxShadow: '0 0 30px rgba(107, 33, 168, 0.3)',
@@ -360,7 +365,7 @@ function App() {
       color: '#9ca3af',
     },
     cta: {
-      padding: '60px 24px',
+      padding: isMobile ? '48px 12px' : '60px 24px',
     },
     ctaContent: {
       maxWidth: '896px',
@@ -455,7 +460,7 @@ function App() {
     { image: assetUrl('dungeon_cmd.png'), title: "Dungeon Fights", description: "Explore dangerous dungeons with your party. Battle monsters, find treasure, and conquer challenging boss fights for epic loot." },
     { image: assetUrl('pet_cmd.png'), title: "Pet Lovers", description: "Adopt and care for adorable pets. Feed them, play with them, and watch them grow. Level up your pets for special bonuses." },
     { image: assetUrl('game1.png'), title: "Cash Flip & Slots", description: "Put your game cash on the line with Cash Flip or spin the slots. Play casino-style mini-games right in Discord." },
-    { image: assetUrl('game2.png'), title: "Roulette", description: "Place your bet on red, black, or a number and see where the roulette wheel lands. Play for fun using SAVAGE in-game currency." },
+    { image: assetUrl('game2.png'), title: "Roulette", description: "Place your bet on red, black, or a number and see where the roulette wheel lands. Play for fun using BERSERK in-game currency." },
   ];
 
   return (
@@ -464,8 +469,8 @@ function App() {
       <nav style={styles.nav}>
         <div style={styles.navContent}>
           <div style={styles.logo}>
-            <span style={{ fontSize: '32px' }}>🎮</span>
-            <span style={styles.logoText}>SAVAGE</span>
+            <span style={{ fontSize: isMobile ? '24px' : '32px' }}>🎮</span>
+            <span style={styles.logoText}>BERSERK</span>
           </div>
           <a href="https://discord.gg/besavage" target="_blank" rel="noopener noreferrer" style={styles.button}>
             Join Server
@@ -478,7 +483,7 @@ function App() {
         <div style={styles.heroOverlay}></div>
         <div style={styles.heroContent}>
           <h1 style={styles.title}>
-            <span style={styles.gradientText}>SAVAGE</span>
+            <span style={styles.gradientText}>BERSERK</span>
             <br />
             <span style={{ color: 'white' }}>Discord Bot</span>
           </h1>
@@ -597,7 +602,7 @@ function App() {
               Join the ultimate gaming experience
             </p>
             <p style={styles.ctaDescription}>
-              Join our massive and famous community of 23k+ members! SAVAGE Bot is the most popular gaming bot with pets, dungeons, economy, and 20+ mini-games. Be part of something legendary.
+              Join our massive and famous community of 23k+ members! BERSERK Bot is the most popular gaming bot with pets, dungeons, economy, and 20+ mini-games. Be part of something legendary.
             </p>
             <div style={styles.ctaStats}>
               <div style={styles.ctaStat}>
@@ -624,7 +629,7 @@ function App() {
       {/* Footer */}
       <footer style={styles.footer}>
         <div style={styles.footerContent}>
-          <p>&copy; 2024 SAVAGE Discord Bot. All rights reserved.</p>
+          <p>&copy; 2024 BERSERK Discord Bot. All rights reserved.</p>
         </div>
       </footer>
     </div>

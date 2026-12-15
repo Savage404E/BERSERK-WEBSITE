@@ -2,7 +2,7 @@ const sections = [
   {
     title: 'Data Collection',
     icon: '📊',
-    paragraphs: ['SAVAGE Bot collects the following data to provide its services:'],
+    paragraphs: ['BERSERK Bot collects the following data to provide its services:'],
     list: [
       <><strong>User IDs:</strong> Unique Discord user identifiers for game progress tracking</>,
       <><strong>Game Data:</strong> Cash, inventory, levels, achievements, and game statistics</>,
@@ -46,12 +46,12 @@ const sections = [
   {
     title: 'Agreement',
     icon: '📋',
-    paragraphs: ["By using SAVAGE Bot, you agree to comply with these Terms of Service, Discord's Terms of Service, and all applicable laws and regulations."],
+    paragraphs: ["By using BERSERK Bot, you agree to comply with these Terms of Service, Discord's Terms of Service, and all applicable laws and regulations."],
   },
   {
     title: 'Service Description',
     icon: '🎮',
-    paragraphs: ['SAVAGE Bot provides entertainment services including gaming, economy systems, and social features on Discord. The service is provided "as is" without warranties.'],
+    paragraphs: ['BERSERK Bot provides entertainment services including gaming, economy systems, and social features on Discord. The service is provided "as is" without warranties.'],
   },
   {
     title: 'User Responsibilities',
@@ -83,7 +83,7 @@ const sections = [
   {
     title: 'Service Modifications',
     icon: '🔧',
-    paragraphs: ['SAVAGE Bot reserves the right to modify, suspend, or discontinue any part of the service at any time without notice. We may update these terms periodically.'],
+    paragraphs: ['BERSERK Bot reserves the right to modify, suspend, or discontinue any part of the service at any time without notice. We may update these terms periodically.'],
   },
   {
     title: 'Disclaimer of Warranties',
@@ -98,7 +98,7 @@ const sections = [
   {
     title: 'Age Requirements',
     icon: '👤',
-    paragraphs: ['You must be at least 13 years old to use SAVAGE Bot. Users under 18 must have parental consent. We comply with COPPA and other child protection laws.'],
+    paragraphs: ['You must be at least 13 years old to use BERSERK Bot. Users under 18 must have parental consent. We comply with COPPA and other child protection laws.'],
   },
   {
     title: 'Privacy and Data',
@@ -108,7 +108,7 @@ const sections = [
   {
     title: 'Intellectual Property',
     icon: '🎯',
-    paragraphs: ['All bot features, code, designs, and content are owned by SAVAGE Bot and protected by copyright and other intellectual property laws. You may not copy, modify, or distribute our content without permission.'],
+    paragraphs: ['All bot features, code, designs, and content are owned by BERSERK Bot and protected by copyright and other intellectual property laws. You may not copy, modify, or distribute our content without permission.'],
   },
   {
     title: 'Service Availability',
@@ -141,9 +141,9 @@ function RulesPage() {
   return (
     <div className="rules-page">
       <header className="rules-nav">
-        <a className="rules-brand" href="./" aria-label="SAVAGE Bot home">
+        <a className="rules-brand" href="./" aria-label="BERSERK Bot home">
           <span className="rules-brand-mark">S</span>
-          <span>SAVAGE <span className="rules-brand-muted">BOT</span></span>
+          <span>BERSERK <span className="rules-brand-muted">BOT</span></span>
         </a>
         <a className="rules-back-button" href="./">
           <span aria-hidden="true">←</span> Back to main page
@@ -155,7 +155,7 @@ function RulesPage() {
           <div className="rules-hero-glow" aria-hidden="true" />
           <div className="rules-hero-content">
             <span className="rules-eyebrow"><span /> COMMUNITY GUIDE</span>
-            <h1>SAVAGE <span>Rules &amp; Policies</span></h1>
+            <h1>BERSERK <span>Rules &amp; Policies</span></h1>
             <p>Your Ultimate Discord Gaming &amp; Economy Companion</p>
             <a className="rules-scroll-button" href="#rules-list">Explore the guide <span aria-hidden="true">↓</span></a>
           </div>
@@ -163,11 +163,11 @@ function RulesPage() {
           <div className="rules-hero-orb rules-hero-orb-two" aria-hidden="true" />
         </section>
 
-        <section className="rules-content" id="rules-list" aria-label="SAVAGE Bot rules and policies">
+        <section className="rules-content" id="rules-list" aria-label="BERSERK Bot rules and policies">
           <div className="rules-section-heading">
             <span>THE PLAYER HANDBOOK</span>
             <h2>Know the rules. <span>Play savage.</span></h2>
-            <p>Please review the information below before using SAVAGE Bot.</p>
+            <p>Please review the information below before using BERSERK Bot.</p>
           </div>
 
           <div className="rules-grid">
@@ -193,8 +193,8 @@ function RulesPage() {
       </main>
 
       <footer className="rules-footer">
-        <span>© 2024 SAVAGE Discord Bot. All rights reserved.</span>
-        <a href="./">← Return to SAVAGE Bot</a>
+        <span>© 2024 BERSERK Discord Bot. All rights reserved.</span>
+        <a href="./">← Return to BERSERK Bot</a>
       </footer>
     </div>
   )
