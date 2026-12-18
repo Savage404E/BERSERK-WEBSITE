@@ -5,35 +5,18 @@ live website : https://savage404e.github.io/BERSERK-WEBSITE/
 
 ![Website preview](https://raw.githubusercontent.com/Savage404E/BERSERK-WEBSITE/refs/heads/main/assets/berserkbot.png)
 
-## Project Structure
+## BERSERK SUPPORT SERVER
 
-```
-website of savage/
-├── index.html
-├── rules.html
-├── package.json
-├── vite.config.js
-├── postcss.config.js
-├── .github/
-│   └── workflows/
-│       └── static.yml
-├── public/
-│   ├── hero-bg.gif
-│   ├── wall-bg.gif
-│   ├── door-bg.gif
-│   ├── card-rng.png
-│   ├── clan_cmd.png
-│   ├── dungeon_cmd.png
-│   ├── pet_cmd.png
-│   ├── game1.png
-│   └── game2.png
-└── src/
-    ├── main.jsx
-    ├── rules.jsx
-    ├── App.jsx
-    ├── RulesPage.jsx
-    ├── rules.css
-    └── index.css
+<div align="center">
+  <center><img src="https://raw.githubusercontent.com/Savage404E/SAVAGE-BOT/refs/heads/main/savage_boy.png" width="150"></center>
+  <br>
+  <a href="https://discord.gg/besavage"><img src="https://invidget.switchblade.xyz/besavage" alt="Discord Invite"/> </a>
+  <a href="https://discord.gg/savage-1189460443736055828"><img src="https://invidget.switchblade.xyz/besavage" alt="Discord Invite"/> </a>
+  <br/>
+  <br><small><p>join our Official Discord Server SAVAGE ! <br/>
+</div>
+
+
 ```
 
 ## License
