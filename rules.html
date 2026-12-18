@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BERSERK — Rules &amp; Policies</title>
+  <meta name="description" content="BERSERK Discord Bot — Rules, Terms of Service and Privacy Policy.">
+  <link rel="icon" type="image/png" href="assets/savage_cash.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+
+  <canvas id="embers"></canvas>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="grain"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="seal">乱</span>
+        <span class="brand-text">BERSERK<em>BOT</em></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#features">Features</a>
+        <a href="rules.html">Rules</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="https://discord.gg/besavage" target="_blank" rel="noopener">Discord</a>
+        <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1460608745502675027" target="_blank" rel="noopener">Add Bot</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="rules-hero">
+    <div>
+      <div class="rules-eyebrow">Community Guide</div>
+      <h1>BERSERK <span>Rules &amp; Policies</span></h1>
+      <p>Your ultimate Discord gaming &amp; economy companion.</p>
+    </div>
+  </header>
+
+  <main class="rules-content">
+    <div class="rules-intro reveal">
+      <span>The Player Handbook</span>
+      <h2>Know the rules. <span>Play Berserk.</span></h2>
+      <p>Please review the information below before using BERSERK Bot.</p>
+    </div>
+
+    <div class="rules-grid">
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">📊</span><span class="rules-card-num">01</span></div>
+        <h3>Data Collection</h3>
+        <p>BERSERK Bot collects the following data to provide its services:</p>
+        <ul>
+          <li><strong>User IDs:</strong> unique Discord user identifiers for game progress tracking</li>
+          <li><strong>Game Data:</strong> cash, inventory, levels, achievements, and game statistics</li>
+          <li><strong>Server Data:</strong> guild IDs for server-specific game progress</li>
+          <li><strong>Command Usage:</strong> when commands are used (not message content)</li>
+          <li><strong>User Preferences:</strong> rules agreement status and settings</li>
+        </ul>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🔐</span><span class="rules-card-num">02</span></div>
+        <h3>Data Security</h3>
+        <p>All stored data is encrypted at rest using AES encryption. User IDs are stored as hashed values where possible. Data is stored securely on protected servers with limited access.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🚫</span><span class="rules-card-num">03</span></div>
+        <h3>Data We Don't Store</h3>
+        <ul>
+          <li>Message content or chat logs</li>
+          <li>Email addresses or personal contact information</li>
+          <li>IP addresses or location data</li>
+          <li>Private messages or DMs</li>
+          <li>User passwords or authentication tokens</li>
+        </ul>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🗑️</span><span class="rules-card-num">04</span></div>
+        <h3>Your Data Rights</h3>
+        <p>You have the following rights regarding your data:</p>
+        <ul>
+          <li><strong>Access:</strong> request a copy of your stored data</li>
+          <li><strong>Deletion:</strong> use <code>!deletemydata</code> to remove all your data</li>
+          <li><strong>Correction:</strong> request corrections to inaccurate data</li>
+          <li><strong>Portability:</strong> request your data in a machine-readable format</li>
+        </ul>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">📢</span><span class="rules-card-num">05</span></div>
+        <h3>Message Content</h3>
+        <p>The bot processes message content in real-time to execute commands but does not store message content. Messages are discarded immediately after processing. Users cannot currently opt-out of message processing as it's required for bot functionality.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">📋</span><span class="rules-card-num">06</span></div>
+        <h3>Agreement</h3>
+        <p>By using BERSERK Bot, you agree to comply with these Terms of Service, Discord's Terms of Service, and all applicable laws and regulations.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🎮</span><span class="rules-card-num">07</span></div>
+        <h3>Service Description</h3>
+        <p>BERSERK Bot provides entertainment services including gaming, economy systems, and social features on Discord. The service is provided "as is" without warranties.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">⚖️</span><span class="rules-card-num">08</span></div>
+        <h3>User Responsibilities</h3>
+        <ul>
+          <li>Maintain account security and don't share credentials</li>
+          <li>Use the bot responsibly and follow all rules</li>
+          <li>Report bugs or issues to bot administrators</li>
+          <li>Respect other users and server communities</li>
+          <li>Not attempt to reverse engineer or exploit the bot</li>
+        </ul>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">⛔</span><span class="rules-card-num">09</span></div>
+        <h3>Prohibited Uses</h3>
+        <ul>
+          <li>Using the bot for illegal or harmful activities</li>
+          <li>Spamming, flooding, or disrupting service</li>
+          <li>Attempting to gain unauthorized access</li>
+          <li>Selling or trading bot currency for real money</li>
+          <li>Creating multiple accounts to bypass restrictions</li>
+        </ul>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">💰</span><span class="rules-card-num">10</span></div>
+        <h3>Virtual Currency</h3>
+        <p>All in-game currency and items have no real-world value and cannot be exchanged for real money or goods. The bot reserves the right to modify or remove currency/items at any time.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🔧</span><span class="rules-card-num">11</span></div>
+        <h3>Service Modifications</h3>
+        <p>BERSERK Bot reserves the right to modify, suspend, or discontinue any part of the service at any time without notice. We may update these terms periodically.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">⚠️</span><span class="rules-card-num">12</span></div>
+        <h3>Disclaimer of Warranties</h3>
+        <p>The service is provided "as is" without warranties of any kind. We are not liable for any damages, losses, or issues arising from bot usage.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🚫</span><span class="rules-card-num">13</span></div>
+        <h3>Termination</h3>
+        <p>We reserve the right to terminate or suspend access to the bot for violations of these terms, at our sole discretion, without notice.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">👤</span><span class="rules-card-num">14</span></div>
+        <h3>Age Requirements</h3>
+        <p>You must be at least 13 years old to use BERSERK Bot. Users under 18 must have parental consent. We comply with COPPA and other child protection laws.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🔒</span><span class="rules-card-num">15</span></div>
+        <h3>Privacy and Data</h3>
+        <p>Your privacy is important to us. Our collection and use of data is governed by our Privacy Policy. By using the bot, you consent to the data practices described therein.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🎯</span><span class="rules-card-num">16</span></div>
+        <h3>Intellectual Property</h3>
+        <p>All bot features, code, designs, and content are owned by BERSERK Bot and protected by copyright and other intellectual property laws. You may not copy, modify, or distribute our content without permission.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">⚡</span><span class="rules-card-num">17</span></div>
+        <h3>Service Availability</h3>
+        <p>While we strive for high uptime, we cannot guarantee 100% service availability. The bot may experience downtime for maintenance, updates, or technical issues beyond our control.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🔄</span><span class="rules-card-num">18</span></div>
+        <h3>Updates and Changes</h3>
+        <p>We regularly update the bot with new features, bug fixes, and balance changes. Major changes will be announced in our Discord server. Continued use of the bot constitutes acceptance of these changes.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">🌐</span><span class="rules-card-num">19</span></div>
+        <h3>Third-Party Services</h3>
+        <p>The bot may integrate with third-party services (Discord API, payment processors, etc.). Your use of these services is subject to their respective terms and policies.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">📧</span><span class="rules-card-num">20</span></div>
+        <h3>Contact and Support</h3>
+        <p>For questions about these terms or to report violations, please contact our support team through the Discord server or use the appropriate channels provided in the bot.</p>
+      </article>
+
+      <article class="rules-card reveal">
+        <div class="rules-card-head"><span class="rules-card-icon">📅</span><span class="rules-card-num">21</span></div>
+        <h3>Last Updated</h3>
+        <p>These Terms of Service were last updated on January 2024. We reserve the right to modify these terms at any time. Changes will be effective immediately upon posting.</p>
+        <a class="rules-back" href="index.html">← Return to BERSERK Bot</a>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2024 BERSERK Discord Bot. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="https://discord.gg/besavage" target="_blank" rel="noopener">Discord Server</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>

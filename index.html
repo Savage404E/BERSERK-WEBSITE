@@ -1,13 +1,198 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/hero-bg.gif" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BERSERK Discord Bot</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BERSERK — Discord Bot</title>
+  <meta name="description" content="BERSERK — the ultimate gaming Discord bot. Pets, economy, dungeons, fishing, clans and 60+ mini games.">
+  <link rel="icon" type="image/png" href="assets/savage_cash.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+
+  <!-- ambient layers -->
+  <canvas id="embers"></canvas>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="grain"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="seal">乱</span>
+        <span class="brand-text">BERSERK<em>BOT</em></span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="rules.html">Rules</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="https://discord.gg/besavage" target="_blank" rel="noopener">Discord</a>
+        <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1460608745502675027" target="_blank" rel="noopener">Add Bot</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-kanji" aria-hidden="true">狂戦士</div>
+    <div class="hero-content">
+      <h1 class="hero-title">
+        <span class="glitch" data-text="BERSERK">BERSERK</span>
+        <span class="hero-sub">Discord Bot</span>
+      </h1>
+
+      <p class="hero-desc reveal">
+        Unleash the beast. Pets, economy, dungeons, fishing, clans and
+        <strong>60+ mini games</strong> — all inside your Discord server.
+      </p>
+
+      <div class="hero-ctas reveal">
+        <a class="btn btn-primary btn-lg" href="https://discord.com/oauth2/authorize?client_id=1460608745502675027" target="_blank" rel="noopener">
+          ⚔ Add to Server
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#features">Explore Features</a>
+        <a class="btn btn-outline btn-lg" href="rules.html">📜 Rules</a>
+      </div>
+
+      <div class="stats-grid reveal" id="stats">
+        <div class="stat-card tilt">
+          <div class="stat-icon">🌏</div>
+          <div class="stat-num">56</div>
+          <div class="stat-label">Total Servers</div>
+        </div>
+        <div class="stat-card tilt">
+          <div class="stat-icon">📈</div>
+          <div class="stat-num">30,301</div>
+          <div class="stat-label">Total Users</div>
+        </div>
+        <div class="stat-card tilt">
+          <img class="stat-icon-img" src="assets/savage_cash.png" alt="">
+          <div class="stat-num" data-target="225000000" data-live="economy">0</div>
+          <div class="stat-label">Game Economy</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span></span></div>
+  </header>
+
+  <div class="brush-line" aria-hidden="true"></div>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>$pet $dungeon $economy $rng $clan $bank $lottery $quest $work $stock $role $daily $fish $shop $rps $split BERSERK $pet $dungeon $economy $rng $clan $bank $lottery $quest $work $stock $role $daily $fish $shop $rps $split BERSERK</span>
+    </div>
+  </div>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="section" id="features">
+    <div class="section-head reveal">
+      <span class="eyebrow">⚔ ARSENAL</span>
+      <h2>Everything You Need to <span class="text-blood">Dominate</span></h2>
+      <p>A full arsenal of systems built for serious grinders.</p>
+    </div>
+
+    <div class="features-grid">
+      <article class="feature-card tilt reveal">
+        <div class="f-top">
+          <h3>Daily Rewards</h3>
+        </div>
+        <div class="f-thumb f-slider" data-images="assets/Daily.png"><img src="assets/Daily.png" alt="Daily Rewards" loading="lazy"></div>
+
+        <p>Claim $daily bonuses and participate in $quest for extra rewards every day.</p>
+      </article>
+      <article class="feature-card tilt reveal">
+        <div class="f-top">
+          <h3>Economy</h3>
+        </div>
+        <div class="f-thumb f-slider" data-images="assets/profile.png assets/inventory.png assets/bank.png"><img src="assets/profile.png" alt="Economy" loading="lazy"></div>
+
+        <p>$cash, $bank, $lottery, $quest, $work, $clan, $stock — a full command economy to grow your wealth.</p>
+      </article>
+      <article class="feature-card tilt reveal">
+        <div class="f-top">
+          <h3>Dungeon, Hunt, Fish &amp; Collections</h3>
+        </div>
+        <div class="f-thumb f-slider" data-images="assets/dungeon.png"><img src="assets/dungeon.png" alt="Dungeon, Hunt, Fish &amp; Collections" loading="lazy"></div>
+
+        <p>Explore dungeons, hunt monsters, fish rare catches and build your collections.</p>
+      </article>
+      <article class="feature-card tilt reveal">
+        <div class="f-top">
+          <h3>Clan</h3>
+        </div>
+        <div class="f-thumb f-slider" data-images="assets/clan.png"><img src="assets/clan.png" alt="Clan" loading="lazy"></div>
+
+        <p>Join or create clans. Build your community and battle together.</p>
+      </article>
+      <article class="feature-card tilt reveal">
+        <div class="f-top">
+          <h3>Casino</h3>
+        </div>
+        <div class="f-thumb f-slider" data-images="assets/mine.png assets/plinko.png assets/RPS.png assets/highlow.png"><img src="assets/mine.png" alt="Casino" loading="lazy"></div>
+
+        <p>Slots, roulette, plinko, mines, high-low, RPS and more casino-style games.</p>
+      </article>
+      <article class="feature-card tilt reveal">
+        <div class="f-top">
+          <h3>Actions Commands</h3>
+        </div>
+        <div class="f-thumb f-slider" data-images="assets/action.png"><img src="assets/action.png" alt="Actions Commands" loading="lazy"></div>
+
+        <p>Fun social commands to interact with other users.</p>
+      </article>
+      <article class="feature-card tilt reveal">
+        <div class="f-top">
+          <h3>Social Games</h3>
+        </div>
+        <div class="f-thumb f-slider" data-images="assets/avatar.png assets/QNA.png assets/shop.png"><img src="assets/avatar.png" alt="Social Games" loading="lazy"></div>
+
+        <p>Avatar, Q&amp;A, shop and community-driven social commands.</p>
+      </article>
+      <article class="feature-card tilt reveal">
+        <div class="f-top">
+          <h3>AFK Mode</h3>
+        </div>
+        <div class="f-thumb f-slider" data-images="assets/afk_mode.png"><img src="assets/afk_mode.png" alt="AFK Mode" loading="lazy"></div>
+
+        <p>Stay AFK and keep earning rewards while you're away.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section">
+    <div class="cta-card reveal tilt">
+      <div class="cta-glow"></div>
+      <h2>Ready to <span class="text-blood">Unleash</span> the Beast?</h2>
+      <p class="cta-sub">Join 25,000+ members already battling in the arena.</p>
+      <p>Add BERSERK to your server in seconds — free, savage, and always online.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary btn-lg" href="https://discord.com/oauth2/authorize?client_id=1460608745502675027" target="_blank" rel="noopener">⚔ Add to Server</a>
+        <a class="btn btn-ghost btn-lg" href="https://discord.gg/besavage" target="_blank" rel="noopener">Join Discord</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="brand"><span class="seal">乱</span><span class="brand-text">BERSERK<em>BOT</em></span></div>
+      <p>© 2024 BERSERK Discord Bot. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="rules.html">Rules &amp; Policies</a>
+        <a href="https://discord.gg/besavage" target="_blank" rel="noopener">Discord Server</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=2"></script>
+</body>
 </html>
