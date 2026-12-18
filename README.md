@@ -3,7 +3,7 @@ A modern, gaming-themed website for the BERSERK Discord Bot built with React and
 
 live website : https://savage404e.github.io/BERSERK-WEBSITE/
 
-![Website preview](https://raw.githubusercontent.com/Savage404E/SAVAGE-WEBSITE/refs/heads/main/public/website_view.png)
+![Website preview](https://raw.githubusercontent.com/Savage404E/BERSERK-WEBSITE/refs/heads/main/assets/berserkbot.png)
 
 ## Project Structure
 
